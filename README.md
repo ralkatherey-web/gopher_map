@@ -2,9 +2,9 @@
 A campus navigation project using shortest-path algorithms.
 
 To run the program you need to install the following libraries:
--osmnx
--tkinter
--tkintermapview
+- osmnx
+- tkinter
+- tkintermapview
 
 After installing the libraries run the program using a code editor or your terminal
 `py gopher_map.py`  
